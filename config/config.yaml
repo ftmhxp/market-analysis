@@ -1,0 +1,82 @@
+# -------------------------------------------------------
+# Market Analysis Config
+# Copy this file to config/secrets.yaml and fill values.
+# secrets.yaml is git-ignored.
+# -------------------------------------------------------
+
+# Target markets
+regions:
+  countries: ["EG", "SA", "AE", "KW", "QA", "BH", "OM"]
+  country_names: ["Egypt", "Saudi Arabia", "UAE", "Kuwait", "Qatar", "Bahrain", "Oman"]
+  geo_codes:          # Google Trends geo codes
+    Egypt: "EG"
+    Saudi Arabia: "SA"
+    UAE: "AE"
+    Kuwait: "KW"
+    Qatar: "QA"
+    Bahrain: "BH"
+    Oman: "OM"
+
+# Google Trends keywords
+trends:
+  keywords:
+    - "personal trainer app"
+    - "fitness app"
+    - "online personal trainer"
+    - "workout app"
+    - "تطبيق لياقة"          # fitness app (Arabic)
+    - "مدرب شخصي"            # personal trainer (Arabic)
+  timeframe: "2023-01-01 2026-05-01"
+
+# Competitor apps to analyse (App Store / Play Store IDs)
+competitor_apps:
+  - name: "MyFitnessPal"
+    ios_id: "341232718"
+    android_id: "com.myfitnesspal.android"
+  - name: "TrueCoach"
+    ios_id: "1030396337"
+    android_id: "co.truecoach.client"   # corrected ID
+  - name: "Fitbod"
+    ios_id: "1041517543"
+    android_id: "com.fitbod.fitbod"
+  - name: "Mindbody"
+    ios_id: "399462109"
+    android_id: "com.mindbodyonline.connect"
+  - name: "TrainHeroic"
+    ios_id: "885261478"
+    android_id: "com.trainheroic.athlete"
+  # Note: Trainerize & PT Distinction are web-first B2B tools with no public Android app
+
+# Reddit subreddits to mine
+reddit:
+  subreddits:
+    - "personaltraining"
+    - "fitness"
+    - "bodyweightfitness"
+    - "xxfitness"
+    - "loseit"
+  search_terms:
+    - "personal trainer app"
+    - "online coaching app"
+    - "PT app"
+    - "fitness app Egypt"
+    - "fitness app Saudi"
+    - "fitness app UAE"
+  limit: 500           # posts per subreddit
+
+# YouTube search queries
+youtube:
+  queries:
+    - "personal trainer Egypt"
+    - "personal trainer Saudi Arabia"
+    - "personal trainer UAE"
+    - "مدرب شخصي"
+    - "online fitness coach Arab"
+  max_results: 50      # per query
+
+# API keys — fill in secrets.yaml (git-ignored)
+api_keys:
+  youtube: ""
+  reddit_client_id: ""
+  reddit_client_secret: ""
+  reddit_user_agent: "market-analysis-bot/1.0"
