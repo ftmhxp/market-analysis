@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Secrets & config
+config/secrets.yaml
+.env
+
+# Data — raw scraped files stay local, not in repo
+data/raw/*.json
+data/raw/*.csv
+data/raw/trends_manual/
+
+# Processed & outputs (generated artifacts)
+data/processed/
+outputs/charts/
+outputs/market_brief.md
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
